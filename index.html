@@ -1,0 +1,46 @@
+---
+layout: default
+title: Joe Marty
+---
+<header class="box lime hero">
+<img src="/assets/joe.jpg" alt="Photo of Joe Marty">
+<div>
+<h1>Joe Marty</h1>
+<p class="tag cursor">Cybersecurity leader &middot; lifelong learner &middot; red team</p>
+</div>
+</header>
+
+<section class="box" id="about">
+<h2>About</h2>
+{% capture bio %}{% include bio.md %}{% endcapture %}{{ bio | markdownify }}
+</section>
+
+<section class="box" id="certs">
+<h2>Certifications</h2>
+<div class="certs">
+<span>CEH</span><span>CISSP</span><span>GPEN</span><span>GICSP</span><span>GPYC</span><span>GRID</span><span>GCWN</span><span>GCUX</span><span>GCIA</span><span>GCIH</span>
+</div>
+<ul>
+<li>Certified Ethical Hacker (CEH)</li>
+<li>(ISC)&sup2; CISSP</li>
+<li>GIAC: GPEN, GICSP, GPYC, GRID, GCWN, GCUX, GCIA, GCIH</li>
+<li>OSCP <span class="dim">(in progress)</span></li>
+</ul>
+</section>
+
+<section class="box" id="press">
+<h2>Press</h2>
+<ul>
+<li><a href="https://www.pearsonvue.com/us/en/military/test-takers/certification-spotlight/joe-marty.html">Pearson VUE Certification Spotlight</a></li>
+<li><a href="https://www.army.mil/article/183500/154th_cyber_protection_team_engaged_in_network_defense_at_cybertropolis_indiana">Army.mil: 154th CPT at Cybertropolis (2017)</a></li>
+<li><a href="https://www.army.mil/article/210750/tiger_stance_focuses_on_realistic_state_of_the_art_cyber_task_force_training">Army.mil: Tiger Stance (2018)</a></li>
+</ul>
+</section>
+
+<section class="box" id="links">
+<h2>Links</h2>
+<ul>
+<li><a href="/blog/">Blog</a> &mdash; notes from the terminal</li>
+<li><a href="https://www.credly.com/users/joseph-marty/badges">Credly badges</a></li>
+</ul>
+</section>

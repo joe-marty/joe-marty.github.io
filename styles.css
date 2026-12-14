@@ -1,0 +1,31 @@
+/* joemarty.com - retro 90s throwback. No frameworks, no build. */
+:root{--bg:#050a1c;--panel:#0a1330;--cyan:#00f0ff;--lime:#7CFF3A;--text:#cfe8ff;--dim:#7f95b8}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;padding:16px;background:var(--bg);color:var(--text);font-family:"Courier New","Lucida Console",monospace;font-size:16px;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto}
+a{color:var(--cyan)}a:visited{color:#b48cff}a:hover{background:var(--cyan);color:var(--bg)}
+h1,h2,h3{font-weight:bold;margin:0 0 .5em}
+h1{color:var(--lime);font-size:2em;letter-spacing:1px;text-shadow:0 0 6px rgba(124,255,58,.5)}
+h2{color:var(--cyan);font-size:1.15em;text-transform:uppercase;letter-spacing:2px;border-bottom:1px dashed var(--cyan);padding-bottom:4px}
+.box{border:2px solid var(--cyan);background:var(--panel);padding:16px;margin:0 0 20px;box-shadow:4px 4px 0 rgba(0,240,255,.25)}
+.box.lime{border-color:var(--lime);box-shadow:4px 4px 0 rgba(124,255,58,.25)}
+.banner{text-align:center;color:var(--dim);font-size:.85em;margin-bottom:16px;border-top:1px solid var(--dim);border-bottom:1px solid var(--dim);padding:4px 0}
+nav{border:2px solid var(--lime);padding:8px 12px;margin-bottom:20px;text-align:center;background:var(--panel)}
+nav a,nav a:visited{margin:0 10px;color:var(--lime);text-decoration:none;font-weight:bold}
+nav a:hover{background:var(--lime);color:var(--bg)}
+.hero{display:flex;gap:20px;align-items:center}
+.hero img{width:180px;height:240px;object-fit:cover;border:3px solid var(--lime);flex:none;box-shadow:0 0 10px rgba(124,255,58,.4)}
+.tag{color:var(--cyan);margin:0}
+.cursor::after{content:"_";color:var(--lime);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+ul{padding-left:1.2em}li{margin:.3em 0}li::marker{color:var(--lime)}
+.certs span{display:inline-block;border:1px solid var(--lime);color:var(--lime);padding:1px 8px;margin:3px 4px 3px 0;font-size:.9em}
+.dim{color:var(--dim)}
+.post-list{list-style:none;padding:0}.post-list li{margin:0 0 14px}.post-list .date{color:var(--lime)}
+article p{margin:0 0 1em}
+footer{text-align:center;color:var(--dim);font-size:.85em;margin:24px 0}
+code{color:var(--lime)}
+pre{border:1px dashed var(--cyan);padding:10px;overflow-x:auto;color:var(--lime)}
+@media(max-width:600px){body{padding:8px;font-size:15px}.hero{flex-direction:column;text-align:center}.hero img{width:150px;height:200px}h1{font-size:1.6em}nav a{display:inline-block;margin:2px 6px}}
+@media(prefers-reduced-motion:reduce){.cursor::after{animation:none}}

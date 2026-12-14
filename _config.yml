@@ -1,0 +1,9 @@
+title: Joe Marty
+description: Joe Marty - cybersecurity leader, lifelong learner, red team.
+url: "https://joemarty.com"
+baseurl: ""
+timezone: America/New_York
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
