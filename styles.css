@@ -28,6 +28,8 @@ footer{text-align:center;color:var(--dim);font-size:.85em;margin:24px 0}
 code{color:var(--lime)}
 pre{border:1px dashed var(--cyan);padding:10px;overflow-x:auto;color:var(--lime)}
 .social-list{list-style:none;padding:0}.social-list li{margin:0 0 16px}.social-list a{text-decoration:none;font-weight:bold}.social-list .icon{vertical-align:middle;margin-right:10px;color:var(--lime)}.social-list a:hover .icon{color:var(--bg)}.npub{display:inline-block;margin-left:34px;color:var(--dim);word-break:break-all;font-size:.75em}
-.certs span.wip{border-style:dashed;color:var(--dim);border-color:var(--dim)}
+.certs span.expired{border-style:dashed;color:var(--dim);border-color:var(--dim)}
+.certs span.wip{border-style:dashed;color:#ffb000;border-color:#ffb000}
+.wip-note{color:#ffb000}
 @media(max-width:600px){body{padding:8px;font-size:15px}.hero{flex-direction:column;text-align:center}.hero img{width:150px;height:200px}h1{font-size:1.6em}nav a{display:inline-block;margin:2px 6px}}
 @media(prefers-reduced-motion:reduce){.cursor::after{animation:none}}
