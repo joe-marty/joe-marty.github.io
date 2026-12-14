@@ -1,0 +1,22 @@
+---
+layout: default
+title: Social
+description: Where to find Joe Marty online.
+---
+<section class="box lime">
+<h1>Social</h1>
+<p class="dim">Find me elsewhere on the net.</p>
+</section>
+
+<section class="box">
+<h2>Profiles</h2>
+<ul class="social-list">
+{% for s in site.data.social %}
+<li>
+<a href="{{ s.url }}" rel="me noopener" target="_blank"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" role="img" aria-label="{{ s.name }} logo" xmlns="http://www.w3.org/2000/svg"><path fill="currentColor" d="{{ s.path }}"/></svg><span class="sname">{{ s.name }}</span></a>
+<span class="dim">&mdash; {{ s.handle }}</span>
+{% if s.note %}<br><small class="npub">{{ s.note }}</small>{% endif %}
+</li>
+{% endfor %}
+</ul>
+</section>
